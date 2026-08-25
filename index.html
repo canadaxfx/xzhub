@@ -354,11 +354,44 @@
     footer a { color: var(--accent); text-decoration: underline; transition: color 0.25s; }
     footer a:visited { color: var(--accent); }
 
+    /* ── Mirror panel ── */
+    .mirror-box {
+      margin: 16px auto 0;
+      max-width: 460px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 18px;
+      background: var(--bg-card);
+      transition: background 0.25s, border-color 0.25s;
+    }
+    .mirror-title {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      white-space: nowrap;
+      transition: color 0.25s;
+    }
+    .mirror-title .zh { text-transform: none; letter-spacing: 0.5px; }
+    .mirror-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 10px;
+      font-size: 0.78rem;
+    }
+    .mirror-links span { white-space: nowrap; color: var(--text-dim); }
+    .mirror-links a { color: var(--text-sub); text-decoration: underline; }
+    .mirror-links a:hover { color: var(--accent); text-decoration: underline; }
+
     @media (max-width: 480px) {
       header { padding: 36px 16px 30px; }
       main { padding: 32px 14px 48px; }
       .cards { grid-template-columns: 1fr; }
       #themeSwitcher { top: 12px; right: 14px; }
+      .mirror-box { padding: 10px 10px; }
+      .mirror-title { font-size: 9.5px; letter-spacing: 0.5px; }
     }
   </style>
 </head>
@@ -440,6 +473,20 @@ if (location.hostname.includes('github.io') && !localStorage.getItem('cfBannerDi
         <div class="card-divider"></div>
         <div class="card-desc-en">Posts and media archived from Weibo, Oasis, Instagram, and Douyin.</div>
         <div class="card-desc-zh zh">微博、绿洲、Instagram、抖音平台图文帖子存档。</div>
+        <div class="card-arrow">Visit</div>
+      </a>
+
+      <a class="card" href="https://xz-gallery-navigator.pages.dev/" target="_blank" rel="noopener">
+        <div class="card-top">
+          <div class="card-names">
+            <div class="card-name">XZ Gallery Navigator</div>
+            <div class="card-name-zh zh">跨库图库导航站</div>
+          </div>
+          <span class="card-tag">Cloudflare</span>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-desc-en">Unified search, playlist, and playback across Studio, HD Misc, and Social Media Archive at once.</div>
+        <div class="card-desc-zh zh">跨工作室、高清综合、社交媒体三大图库统一搜索、建立播放列表并直接播放。</div>
         <div class="card-arrow">Visit</div>
       </a>
 
@@ -557,6 +604,26 @@ if (location.hostname.includes('github.io') && !localStorage.getItem('cfBannerDi
 <footer>
   <div><a href="https://www.youtube.com/@CanadaXFX" target="_blank" rel="noopener">YouTube</a> &nbsp;·&nbsp; <a href="https://contact-us-866.pages.dev/?return=https://xzhub.pages.dev/" target="_blank" rel="noopener">Contact Us</a></div>
   <div style="margin-top:4px"><a href="https://canadaxfx-tools.pages.dev/" target="_blank" rel="noopener">CanadaXFX Tools · 冲浪工具箱</a></div>
+  <div class="mirror-box">
+    <div class="mirror-title">Legacy GitHub Mirrors <span class="zh">· 备用镜像</span></div>
+    <div class="mirror-links">
+      <a href="https://canadaxfx.github.io/XZ-Studio-Gallery/" target="_blank" rel="noopener">Studio Gallery</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/XZ-HD-Gallery-Misc/" target="_blank" rel="noopener">HD Gallery Misc</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/XZ-social-media-archive/" target="_blank" rel="noopener">Social Media Archive</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/xz-gallery-navigator/" target="_blank" rel="noopener">Gallery Navigator</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/XZworks/" target="_blank" rel="noopener">Screen Arts</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/XZYT/" target="_blank" rel="noopener">XZYT</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/XZ-article-archive/" target="_blank" rel="noopener">Article Archive</a>
+      <span>·</span>
+      <a href="https://canadaxfx.github.io/xiaozhan/" target="_blank" rel="noopener">Social Media Hub</a>
+    </div>
+  </div>
   <div style="margin-top:4px">Not affiliated with Xiao Zhan or his management<br><span class="zh">非官方网站，版权归各原作者所有</span></div>
   <div style="margin-top:4px">&copy; 2026 CanadaXFX 保留所有权利</div>
 </footer>
