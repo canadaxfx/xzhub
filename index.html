@@ -178,6 +178,18 @@
       white-space: nowrap;
       margin-bottom: 4px;
     }
+    /* CanadaXFX logo left of the title; the title itself stays centred (logo hangs outside it).
+       Light logo (black "Canada") for the light theme, dark logo (white "Canada") for Rose */
+    .brand-row { position: relative; display: inline-block; margin-bottom: 4px; }
+    .brand-row h1 { margin-bottom: 0; }
+    .brand-logo { position: absolute; right: calc(100% + 20px); top: 50%; transform: translateY(-50%); height: 86px; width: auto; }
+    .brand-logo-light, [data-theme="chinese"] .brand-logo-dark { display: none; }
+    [data-theme="chinese"] .brand-logo-light { display: block; }
+    @media (max-width: 820px) {
+      .brand-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
+      .brand-logo { position: static; transform: none; height: min(13vw, 86px); flex: none; }
+      .brand-row h1 { font-size: min(7.4vw, 3.6rem); }
+    }
     header h1 em {
       color: var(--accent);
       font-style: italic;
@@ -414,8 +426,11 @@ if (location.hostname.includes('github.io') && !localStorage.getItem('cfBannerDi
     <button class="ts-dot" data-t="rose"    title="Rose Blossom" style="background:#FF5F91"></button>
     <button class="ts-dot ts-dot-light" data-t="chinese" title="Chinese Elegant" style="background:#F0DCC0"></button>
   </div>
-  <div class="site-label">CanadaXFX · Fan Sites</div>
-  <h1>Xiao Zhan <em>Universe</em></h1>
+  <div class="brand-row">
+    <img class="brand-logo brand-logo-dark" src="canadaxfx-logo-dark.png" alt="CanadaXFX" width="237" height="200">
+    <img class="brand-logo brand-logo-light" src="canadaxfx-logo-light.png" alt="CanadaXFX" width="239" height="200">
+    <h1>Xiao Zhan <em>Universe</em></h1>
+  </div>
   <div class="header-zh zh">肖战粉丝站</div>
   <div class="header-bullets">
     <div class="header-bullet">Galleries<span>·</span>Screen Works<span>·</span>Articles<span>·</span>Social Media</div>
