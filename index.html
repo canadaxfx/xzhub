@@ -6,6 +6,14 @@
   <meta name="robots" content="noai, noimageai" />
   <meta name="copyright" content="Content curation and organization © 2026 CanadaXFX. Unauthorized AI training prohibited." />
   <title>Xiao Zhan Universe · 肖战粉丝站导航</title>
+  <meta name="theme-color" content="#F4EFE6">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-title" content="XZ Universe">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="description" content="A complete directory of CanadaXFX fan sites dedicated to Xiao Zhan — galleries, archives, video, and more.">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZZSK9CMRR"></script>
   <script>
@@ -691,5 +699,11 @@ if (location.hostname.includes('github.io') && !localStorage.getItem('cfBannerDi
   })();
 </script>
 
+<script>
+// Service worker: installable app + offline start page (website only, not file://)
+if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+}
+</script>
 </body>
 </html>
